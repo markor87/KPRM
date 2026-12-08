@@ -105,6 +105,7 @@ class ActivityResource extends Resource
                         'users' => 'success',
                         'podaci_o_radnom_mestu' => 'warning',
                         'organ_pristupi' => 'info',
+                        'obavestenja' => 'gray',
                         default => 'danger',
                     })
                     ->formatStateUsing(fn ($state) => match($state) {
@@ -112,6 +113,7 @@ class ActivityResource extends Resource
                         'users' => 'Корисници',
                         'podaci_o_radnom_mestu' => 'Радна места',
                         'organ_pristupi' => 'Органи у саставу',
+                        'obavestenja' => 'Обавештења',
                         default => ucfirst($state),
                     })
                     // ID радног места испод беџа, а не у засебној колони: табела је фиксне
@@ -159,6 +161,7 @@ class ActivityResource extends Resource
                         'users' => 'Корисници',
                         'podaci_o_radnom_mestu' => 'Радна места',
                         'organ_pristupi' => 'Органи у саставу',
+                        'obavestenja' => 'Обавештења',
                     ])
                     ->multiple(),
 

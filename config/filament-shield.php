@@ -174,7 +174,8 @@ return [
             ],
         ],
         'exclude' => [
-            //
+            // Шаблоне покрива посебна дозвола ObavestenjaOIspravkama, не дозволе ресурса.
+            \App\Filament\Resources\SablonObavestenjaResource::class,
         ],
     ],
 
@@ -232,6 +233,8 @@ return [
         // Кључ постаје назив дозволе (pascal): IzborOrganaNaKontrolnojTabli.
         // Омогућава падајућу листу органа изнад графикона на контролној табли.
         'izbor_organa_na_kontrolnoj_tabli' => 'Избор органа на контролној табли',
+        // ObavestenjaOIspravkama: шаблони обавештења и слање мејла корисницима радног места.
+        'obavestenja_o_ispravkama' => 'Обавештења о исправкама',
     ],
 
     /*

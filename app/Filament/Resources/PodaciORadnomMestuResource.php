@@ -43,6 +43,7 @@ use Filament\Actions\BulkActionGroup;
 use Filament\Actions\DeleteBulkAction;
 use Filament\Actions\RestoreBulkAction;
 use Filament\Actions\ForceDeleteBulkAction;
+use App\Filament\Actions\PosaljiObavestenjeAction;
 use App\Filament\Resources\PodaciORadnomMestuResource\Pages\ListPodaciORadnomMestus;
 use App\Filament\Resources\PodaciORadnomMestuResource\Pages\CreatePodaciORadnomMestu;
 use App\Filament\Resources\PodaciORadnomMestuResource\Pages\EditPodaciORadnomMestu;
@@ -1814,6 +1815,7 @@ class PodaciORadnomMestuResource extends Resource
                         }),
                     EditAction::make()
                         ->label('Измени'),
+                    PosaljiObavestenjeAction::make(),
                     DeleteAction::make()
                         ->label('Обриши'),
                     RestoreAction::make()

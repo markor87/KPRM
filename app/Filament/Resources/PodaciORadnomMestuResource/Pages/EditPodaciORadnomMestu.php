@@ -2,6 +2,7 @@
 
 namespace App\Filament\Resources\PodaciORadnomMestuResource\Pages;
 
+use App\Filament\Actions\PosaljiObavestenjeAction;
 use Filament\Actions\DeleteAction;
 use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 use Throwable;
@@ -45,6 +46,7 @@ class EditPodaciORadnomMestu extends EditRecord
     protected function getHeaderActions(): array
     {
         return [
+            PosaljiObavestenjeAction::make(),
             DeleteAction::make(),
         ];
     }
